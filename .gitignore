@@ -1,0 +1,39 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv*/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor configuration
+.idea/
+.vscode/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials/
+
+# Generated files
+/build/
+/dist/
+*.log
+*.tmp
+
+# Local generated artifacts
+/data/raw/BOVA11.SA_5m.csv
+/data/processed/BOVA11.SA_5m_processed.csv
+/reports/BOVA11.SA_5m_price_ema.html
